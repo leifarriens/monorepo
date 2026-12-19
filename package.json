@@ -28,5 +28,5 @@
       "non-existant-packages"
     ]
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.29.0"
 }
